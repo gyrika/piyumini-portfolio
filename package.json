@@ -1,0 +1,13 @@
+{
+  "name": "piyumini-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static portfolio site for Piyumini Abeysundara.",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.6"
+  }
+}

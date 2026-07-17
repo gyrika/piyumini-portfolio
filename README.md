@@ -3,9 +3,22 @@
 A static one-page portfolio site. No build step, no framework — just `index.html`, `styles.css`, `script.js`, and an `assets/` folder with your two photos.
 
 ## Run it locally
-Just open `index.html` in a browser, or serve the folder:
+Open `index.html` directly in a browser, or use one of these local server options:
+
+### Option A — npm
+```bash
+npm install
+npm start
+```
+
+### Option B — npx
 ```
 npx serve .
+```
+
+### Option C — Python
+```bash
+python3 -m http.server 4173
 ```
 
 ## Deploy to Vercel
